@@ -364,6 +364,7 @@ main #seccion-2 #contenido #caja2 span .iconos {
 }
 
 main #seccion-3 {
+    overflow: hidden;
     display: flex;
     padding: 0 9px;
     flex-direction: column;
@@ -907,4 +908,43 @@ main #seccion-6 #boleta .edad #number{
     background: none;
     color: white;
     font-size: 25px;
+}
+
+@media (max-width:991px) {
+    header nav #bottons-nav #menuH{
+        display: inline-block;
+        cursor: pointer;
+    }
+    header nav a{
+        width: 50%;
+        height: 500px;
+        position: absolute;
+        background-color: #17191E;
+        right: -100%;
+        top: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+    header nav a.active{
+        right: 0;
+    }
+    html {
+        
+        font-size: 12px;
+    }
+    header{
+        overflow: hidden;
+    }
+    header #banner-content #principal-text h1{
+        font-size: 60px;
+    }
+    header #banner-content #principal-text h2{
+        font-size: 20px;
+    }
+    main #RUTAS h3{
+        font-size: 60px;
+    }
+    main #seccion-3 #productos {
+        font-size: 20px;
+    }
 }
