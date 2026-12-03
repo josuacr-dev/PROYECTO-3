@@ -55,7 +55,9 @@ nav #bottons-nav #sign-up {
     border-radius: 5px;
     border: solid 1px, #E52B35;
 }
-
+#menuH{
+    display: none;
+}
 header #banner-content {
     background-size: cover;
     background-repeat: no-repeat;
@@ -332,6 +334,8 @@ main #seccion-2 #contenido #caja1 #text-caja1 {
 }
 
 main #seccion-2 #contenido {
+    align-items: center;
+    justify-content: center;
     display: flex;
     flex-wrap: wrap;
     gap: 15px;
@@ -341,11 +345,11 @@ main #seccion-2 #contenido {
 main #seccion-2 #contenido #caja2 {
     display: flex;
     flex-wrap: wrap;
-    width: 20%;
+    /* width: 20%; */
     padding: 0 14px;
     flex-direction: column;
-    align-items: flex-end;
-    gap: 38px;
+    align-items: center;
+    gap: 30px;
     justify-content: center;
 }
 
@@ -371,6 +375,8 @@ main #seccion-3 {
     /* align-items: center; */
     /* gap: 10px; */
     background: #17191E;
+    align-items: center;
+    justify-content: center;
 }
 
 main #seccion-3 #productos {
@@ -395,6 +401,9 @@ main #seccion-3 #disponibles #suetas {
     /* width: 837px; */
     /* height: 772px; */
     gap: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 main #seccion-3 #disponibles {
@@ -412,6 +421,10 @@ main #seccion-3 #disponibles #objetos {
     flex-wrap: wrap;
     /* width: 837px; */
     /* height: 772px; */
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
 }
 
 main #seccion-4 {
@@ -607,7 +620,7 @@ main #seccion-6 #boleta #contacto .numero {
     color: #ffffff;
 }
 
-main footer {
+footer {
     display: flex;
     padding: 33px 28px;
     align-items: flex-end;
@@ -619,7 +632,7 @@ main footer {
     align-items: center;
 }
 
-main footer #patrocinadores {
+footer #patrocinadores {
     display: flex;
     padding: 29px 47px;
     justify-content: center;
@@ -911,26 +924,30 @@ main #seccion-6 #boleta .edad #number{
 }
 
 @media (max-width:991px) {
-    header nav #bottons-nav #menuH{
+    header nav #menuH{
         display: inline-block;
         cursor: pointer;
     }
-    header nav a{
+    header nav #menu-navegacion{
         width: 50%;
         height: 500px;
         position: absolute;
-        background-color: #17191E;
+        background-color: #6e0000e3;
         right: -100%;
         top: 100%;
         display: flex;
         flex-direction: column;
     }
-    header nav a.active{
+    header nav #menu-navegacion.active{
         right: 0;
     }
+    header nav #menu-navegacion a{
+        font-size: 30px;
+        text-align: center;
+        margin: 30px;
+    }
     html {
-        
-        font-size: 12px;
+        font-size: 20px;
     }
     header{
         overflow: hidden;
@@ -947,4 +964,27 @@ main #seccion-6 #boleta .edad #number{
     main #seccion-3 #productos {
         font-size: 20px;
     }
-}
+    main #seccion-4 #titulo{
+        font-size: 20px;
+    }
+    main #seccion-4 p{
+        font-size: 70px;
+        width: 100%;
+    }
+    main #seccion-7 #titulo-premio h3{
+        font-size: 30px;
+    }
+    main #seccion-7 #tarjetas-premios{
+        gap: 20px;
+    }
+    main #seccion-6 #boleta h3{
+        font-size: 15px;
+        
+    }
+    header nav #bottons-nav a{
+        font-size: 15px;
+    }
+    header nav #bottons-nav{
+        width: 180px;
+        gap: 8px;
+    }
