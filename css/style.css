@@ -942,37 +942,37 @@ main #seccion-6 #boleta .edad #number{
         right: 0;
     }
     header nav #menu-navegacion a{
-        font-size: 30px;
+        font-size: 20px;
         text-align: center;
         margin: 30px;
     }
     html {
-        font-size: 20px;
+        font-size: 15px;
     }
     header{
         overflow: hidden;
     }
     header #banner-content #principal-text h1{
-        font-size: 60px;
+        font-size: 40px;
     }
     header #banner-content #principal-text h2{
-        font-size: 20px;
+        font-size: 15px;
     }
     main #RUTAS h3{
-        font-size: 60px;
+        font-size: 45px;
     }
     main #seccion-3 #productos {
-        font-size: 20px;
+        font-size: 15px;
     }
     main #seccion-4 #titulo{
-        font-size: 20px;
+        font-size: 15px;
     }
     main #seccion-4 p{
-        font-size: 70px;
+        font-size: 55px;
         width: 100%;
     }
     main #seccion-7 #titulo-premio h3{
-        font-size: 30px;
+        font-size: 25px;
     }
     main #seccion-7 #tarjetas-premios{
         gap: 20px;
@@ -982,10 +982,17 @@ main #seccion-6 #boleta .edad #number{
         
     }
     header nav #bottons-nav a{
-        font-size: 15px;
+        font-size: 10px;
     }
     header nav #bottons-nav{
         width: 180px;
         gap: 8px;
+    }
+    header nav img{
+        width: 100px;
+        
+    }
+    main #seccion-camino .las-rutas .titulo-rutas{
+        font-size: 40px;
     }
 }
