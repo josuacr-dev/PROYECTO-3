@@ -226,6 +226,26 @@ main #RUTAS #tarjetas #tarjeta-1 {
     border-radius: 15px;
     border: 1px solid #9B9B9B;
     background: url(../img/Ruta\ niños.png) lightgray 50% / cover no-repeat;
+    padding: 10px;
+}
+
+main #RUTAS #tarjetas #tarjeta-1 #rutaN{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bolder;
+    color: white;
+    background-color: #32313171;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+main #RUTAS #tarjetas #tarjeta-1 #rutaN span{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bolder;
+    color: rgb(255, 2, 2);
+    padding: 10px;
+    border-radius: 15px;
 }
 
 main #RUTAS #tarjetas #tarjeta-2 {
@@ -234,6 +254,29 @@ main #RUTAS #tarjetas #tarjeta-2 {
     border-radius: 15px;
     border: 1px solid #9B9B9B;
     background: url(../img/Ruta\ adulto.png) lightgray 50% / cover no-repeat;
+    padding: 10px;
+    
+}
+
+main #RUTAS #tarjetas #tarjeta-2 #rutaN span{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bolder;
+    color: rgb(255, 2, 2);
+    padding: 10px;
+    border-radius: 15px;
+}
+
+
+
+main #RUTAS #tarjetas #tarjeta-2 #rutaN{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bolder;
+    color: white;
+    background-color: #32313171;
+    padding: 10px;
+    border-radius: 15px;
 }
 
 main #RUTAS #tarjetas #tarjeta-3 {
@@ -242,6 +285,28 @@ main #RUTAS #tarjetas #tarjeta-3 {
     border-radius: 15px;
     border: 1px solid #9B9B9B;
     background: url(../img/Ruta\ adultoMayor.png) lightgray 50% / cover no-repeat;
+    padding: 10px;
+}
+
+main #RUTAS #tarjetas #tarjeta-3 #rutaN span{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bolder;
+    color: rgb(255, 2, 2);
+    padding: 10px;
+    border-radius: 15px;
+}
+
+
+
+main #RUTAS #tarjetas #tarjeta-3 #rutaN{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bolder;
+    color: white;
+    background-color: #32313171;
+    padding: 10px;
+    border-radius: 15px;
 }
 
 main #seccion-2 {
@@ -506,7 +571,7 @@ main #seccion-5 {
 
 main #seccion-5 #imagenes {
     width: 4551px;
-    height: 519px;
+    height: 430px;
 }
 
 main #seccion-5 h2 {
@@ -545,7 +610,7 @@ main #seccion-6 #boleta {
 
 main #seccion-6 #boleta .datos {
     display: flex;
-    width: 565px;
+    width: 60%;
     height: 58px;
     padding: 10px;
     align-items: flex-end;
@@ -606,18 +671,21 @@ main #seccion-6 #boleta #enviar {
 
 main #seccion-6 #boleta #contacto {
     display: flex;
-    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
 }
 
 main #seccion-6 #boleta #contacto .numero {
     display: flex;
-    width: 251px;
+    width: 80%;
     height: 58px;
     padding: 10px;
     align-items: flex-end;
     gap: 10px;
     background: rgba(0, 0, 0, 0.23);
     color: #ffffff;
+    justify-content: center;
 }
 
 footer {
@@ -994,5 +1062,18 @@ main #seccion-6 #boleta .edad #number{
     }
     main #seccion-camino .las-rutas .titulo-rutas{
         font-size: 40px;
+    }
+    main #seccion-5 #imagenes img{
+        width: 300px;
+        height: 300px;
+    }
+    main #seccion-5 #imagenes{
+        height: 250px;
+    }
+    main #conoceLS h2{
+        font-size: 50px;
+    }
+    main #conoceLS p{
+        font-size: 30px;
     }
 }
