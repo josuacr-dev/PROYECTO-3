@@ -1076,4 +1076,26 @@ main #seccion-6 #boleta .edad #number{
     main #conoceLS p{
         font-size: 30px;
     }
+    main #RUTAS #tarjetas #tarjeta-1 #rutaN{
+        font-size: 9px;
+    }
+    main #RUTAS #tarjetas #tarjeta-1 #rutaN span{
+        font-size: 10px;
+    }
+    main #RUTAS #tarjetas #tarjeta-2 #rutaN{
+        font-size: 8px;
+    }
+    main #RUTAS #tarjetas #tarjeta-2 #rutaN span{
+        font-size: 10px;
+    }
+    main #RUTAS #tarjetas #tarjeta-3 #rutaN{
+        font-size: 8px;
+    }
+    main #RUTAS #tarjetas #tarjeta-3 #rutaN span{
+        font-size: 9px;
+    }
+    main #seccion-2 #contenido #caja1 img{
+        width: 300px;
+        height: 300px;
+    }
 }
