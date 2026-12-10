@@ -1098,4 +1098,17 @@ main #seccion-6 #boleta .edad #number{
         width: 300px;
         height: 300px;
     }
+    main #seccion-2 #contenido #caja1{
+        text-align: center;
+    }
+    main #seccion-2 #contenido #caja1 #el-ciclismo{
+        text-align: justify;
+    }
+    main #seccion-2 #contenido #caja2{
+        font-size: 10px;
+    }
+    main #seccion-2 #contenido #caja2 .iconos img{
+        width: 80px;
+        height: 90px;
+    }
 }
